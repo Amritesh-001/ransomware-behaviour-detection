@@ -1,0 +1,22 @@
+{"timestamp": 1798680077.86, "file": "semester_notes.txt", "event": "modified", "entropy": 4.01, "delta_h": 0.02, "risk_score": 1.7, "severity": "NORMAL", "action": "ALLOW BACKUP"}
+{"timestamp": 1798680077.863, "file": "notes_backup.zip", "event": "created", "entropy": 5.82, "delta_h": 0.0, "risk_score": 3.3, "severity": "NORMAL", "action": "ALLOW BACKUP"}
+{"timestamp": 1798680077.863, "file": "project_report.pdf.locked", "event": "renamed", "entropy": 7.96, "delta_h": 0.0, "risk_score": 50.0, "severity": "MEDIUM", "action": "PAUSE BACKUP SYNC; ALERT USER"}
+{"timestamp": 1798680077.863, "file": "doc_00.txt", "event": "modified", "entropy": 7.95, "delta_h": 3.75, "risk_score": 36.7, "severity": "LOW", "action": "LOG & ELEVATE SAMPLING"}
+{"timestamp": 1798680077.863, "file": "doc_01.txt", "event": "modified", "entropy": 7.96, "delta_h": 3.76, "risk_score": 38.3, "severity": "LOW", "action": "LOG & ELEVATE SAMPLING"}
+{"timestamp": 1798680077.863, "file": "doc_02.txt", "event": "modified", "entropy": 7.95, "delta_h": 3.75, "risk_score": 40.0, "severity": "LOW", "action": "LOG & ELEVATE SAMPLING"}
+{"timestamp": 1798680077.864, "file": "doc_03.txt", "event": "modified", "entropy": 7.96, "delta_h": 3.76, "risk_score": 41.7, "severity": "LOW", "action": "LOG & ELEVATE SAMPLING"}
+{"timestamp": 1798680077.864, "file": "doc_04.txt", "event": "modified", "entropy": 7.95, "delta_h": 3.75, "risk_score": 43.3, "severity": "LOW", "action": "LOG & ELEVATE SAMPLING"}
+{"timestamp": 1798680077.864, "file": "doc_05.txt", "event": "modified", "entropy": 7.95, "delta_h": 3.75, "risk_score": 45.0, "severity": "LOW", "action": "LOG & ELEVATE SAMPLING"}
+{"timestamp": 1798680077.864, "file": "doc_06.txt", "event": "modified", "entropy": 7.96, "delta_h": 3.76, "risk_score": 46.7, "severity": "LOW", "action": "LOG & ELEVATE SAMPLING"}
+{"timestamp": 1798680077.864, "file": "doc_07.txt", "event": "modified", "entropy": 7.96, "delta_h": 3.76, "risk_score": 48.3, "severity": "LOW", "action": "LOG & ELEVATE SAMPLING"}
+{"timestamp": 1798680077.864, "file": "doc_08.txt", "event": "modified", "entropy": 7.96, "delta_h": 3.76, "risk_score": 50.0, "severity": "MEDIUM", "action": "PAUSE BACKUP SYNC; ALERT USER"}
+{"timestamp": 1798680077.865, "file": "doc_09.txt", "event": "modified", "entropy": 7.95, "delta_h": 3.75, "risk_score": 51.7, "severity": "MEDIUM", "action": "PAUSE BACKUP SYNC; ALERT USER"}
+{"timestamp": 1798680077.865, "file": "doc_10.txt", "event": "modified", "entropy": 7.96, "delta_h": 3.76, "risk_score": 53.3, "severity": "MEDIUM", "action": "PAUSE BACKUP SYNC; ALERT USER"}
+{"timestamp": 1798680077.865, "file": "doc_11.txt", "event": "modified", "entropy": 7.96, "delta_h": 3.76, "risk_score": 55.0, "severity": "MEDIUM", "action": "PAUSE BACKUP SYNC; ALERT USER"}
+{"timestamp": 1798680077.865, "file": "doc_12.txt", "event": "modified", "entropy": 7.96, "delta_h": 3.76, "risk_score": 55.0, "severity": "MEDIUM", "action": "PAUSE BACKUP SYNC; ALERT USER"}
+{"timestamp": 1798680077.865, "file": "doc_13.txt", "event": "modified", "entropy": 7.96, "delta_h": 3.76, "risk_score": 55.0, "severity": "MEDIUM", "action": "PAUSE BACKUP SYNC; ALERT USER"}
+{"timestamp": 1798680077.865, "file": "doc_14.txt", "event": "modified", "entropy": 7.95, "delta_h": 3.75, "risk_score": 55.0, "severity": "MEDIUM", "action": "PAUSE BACKUP SYNC; ALERT USER"}
+{"timestamp": 1798680077.866, "file": "doc_15.txt", "event": "modified", "entropy": 7.96, "delta_h": 3.76, "risk_score": 55.0, "severity": "MEDIUM", "action": "PAUSE BACKUP SYNC; ALERT USER"}
+{"timestamp": 1798680077.866, "file": "doc_16.txt", "event": "modified", "entropy": 7.96, "delta_h": 3.76, "risk_score": 55.0, "severity": "MEDIUM", "action": "PAUSE BACKUP SYNC; ALERT USER"}
+{"timestamp": 1798680077.866, "file": "doc_17.txt", "event": "modified", "entropy": 7.95, "delta_h": 3.75, "risk_score": 55.0, "severity": "MEDIUM", "action": "PAUSE BACKUP SYNC; ALERT USER"}
+{"timestamp": 1798680077.866, "file": ".budget_2026_canary.xlsx", "event": "modified", "risk_score": 100.0, "severity": "CRITICAL", "reason": "Canary decoy file triggered", "action": "PAUSE SYNC & HALT PROCESS"}
